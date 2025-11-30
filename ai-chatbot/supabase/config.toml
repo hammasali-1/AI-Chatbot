@@ -1,0 +1,7 @@
+project_id = "faxsagszadxudggbpkam"
+
+[auth]
+enabled = true
+
+[functions.chat-groq]
+verify_jwt = true
